@@ -1,0 +1,980 @@
+<scheme name="Furusato" version="142" parent_scheme="Darcula">
+  <metaInfo>
+    <property name="created">2026-12-27T00:00:00</property>
+    <property name="ide">PyCharm</property>
+    <property name="ideVersion">2024.1</property>
+    <property name="modified">2026-12-27T00:00:00</property>
+    <property name="originalScheme">Furusato</property>
+    <property name="vendor">x017</property>
+    <property name="description">Furusato - A dark, modern theme with soft blues, greys, and subtle contrasts. Ported from furusato-vscode.</property>
+  </metaInfo>
+  <colors>
+    <!-- Editor background -->
+    <option name="CARET_COLOR" value="adbac7" />
+    <option name="CARET_ROW_COLOR" value="121417" />
+    <option name="SELECTION_BACKGROUND" value="181a1e" />
+    <option name="SELECTION_FOREGROUND" value="adbac7" />
+
+    <!-- Gutter / Line numbers -->
+    <option name="GUTTER_BACKGROUND" value="090b0d" />
+    <option name="LINE_NUMBERS_COLOR" value="8a949e" />
+    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="adbac7" />
+
+    <!-- Indent guides -->
+    <option name="INDENT_GUIDE" value="1e2025" />
+    <option name="SELECTED_INDENT_GUIDE" value="2d3035" />
+
+    <!-- Whitespace -->
+    <option name="WHITESPACES" value="1e2025" />
+
+    <!-- Scrollbar / right margin -->
+    <option name="RIGHT_MARGIN_COLOR" value="1e2025" />
+    <option name="ScrollBar.MAC.trackColor" value="07080a" />
+    <option name="ScrollBar.MAC.thumbColor" value="1e2025" />
+    <option name="ScrollBar.MAC.hoverThumbColor" value="2d3035" />
+
+    <!-- Tabs / File status -->
+    <option name="FILESTATUS_modified" value="f2d49e" />
+    <option name="FILESTATUS_added" value="526d7c" />
+    <option name="FILESTATUS_deleted" value="B86A6A" />
+    <option name="FILESTATUS_unknown" value="8a949e" />
+
+    <!-- Search results -->
+    <option name="SEARCH_RESULT_ATTRIBUTES" value="f2d49e" />
+    <option name="TEXT_SEARCH_RESULT_ATTRIBUTES" value="f2d49e" />
+
+    <!-- Console -->
+    <option name="CONSOLE_BACKGROUND_KEY" value="07080a" />
+
+    <!-- Diff -->
+    <option name="DIFF_INSERTED" value="526d7c" />
+    <option name="DIFF_DELETED" value="B86A6A" />
+    <option name="DIFF_MODIFIED" value="f2d49e" />
+
+    <!-- Breadcrumbs -->
+    <option name="BREADCRUMBS_CURRENT" value="adbac7" />
+    <option name="BREADCRUMBS_HOVERED" value="adbac7" />
+    <option name="BREADCRUMBS_DEFAULT" value="8a949e" />
+    <option name="BREADCRUMBS_INACTIVE" value="8a949e" />
+
+    <!-- Tear / fold -->
+    <option name="FOLDED_TEXT_BORDER_COLOR" value="2d3035" />
+
+    <!-- Separator -->
+    <option name="SEPARATOR_BELOW_COLOR" value="181a1e" />
+    <option name="SEPARATOR_ABOVE_COLOR" value="181a1e" />
+
+    <!-- Notification -->
+    <option name="NOTIFICATION_BACKGROUND" value="0f1114" />
+
+    <!-- Tabbed pane -->
+    <option name="TEARLINE_COLOR" value="181a1e" />
+    <option name="SOFT_WRAP_SIGN_COLOR" value="8a949e" />
+
+    <!-- Documentation -->
+    <option name="DOCUMENTATION_COLOR" value="0f1114" />
+
+    <!-- Inline parameter hints -->
+    <option name="INLINE_PARAMETER_HINT" value="1e2025" />
+    <option name="INLINE_PARAMETER_HINT_CURRENT" value="2d3035" />
+    <option name="INLINE_PARAMETER_HINT_HIGHLIGHTED" value="181a1e" />
+
+    <!-- Modified lines -->
+    <option name="MODIFIED_LINES_COLOR" value="f2d49e" />
+    <option name="ADDED_LINES_COLOR" value="526d7c" />
+    <option name="DELETED_LINES_COLOR" value="B86A6A" />
+
+    <!-- Bookmark / Error stripe -->
+    <option name="ERROR_STRIPE_COLOR" value="B86A6A" />
+    <option name="WARNING_STRIPE_COLOR" value="f2d49e" />
+    <option name="INFO_STRIPE_COLOR" value="64778d" />
+  </colors>
+  <attributes>
+    <!-- Default text (editor background + foreground) -->
+    <option name="TEXT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+        <option name="BACKGROUND" value="090b0d" />
+      </value>
+    </option>
+    <option name="DEFAULT_IDENTIFIER" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_KEYWORD" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_NUMBER" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+    <option name="DEFAULT_STRING" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="DEFAULT_COMMENT" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_LINE_COMMENT" baseAttributes="DEFAULT_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="DEFAULT_BLOCK_COMMENT" baseAttributes="DEFAULT_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOC_COMMENT" baseAttributes="DEFAULT_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOC_COMMENT_TAG" baseAttributes="DEFAULT_DOC_MARKUP">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOC_COMMENT_TAG_VALUE" baseAttributes="DEFAULT_DOC_MARKUP">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOC_MARKUP" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_CALL" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_FUNCTION_DECLARATION" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_CLASS_NAME" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="DEFAULT_CLASS_REFERENCE" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="DEFAULT_INTERFACE_NAME" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="DEFAULT_CONSTANT" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+    <option name="DEFAULT_INSTANCE_FIELD" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="DEFAULT_INSTANCE_METHOD" baseAttributes="DEFAULT_FUNCTION_DECLARATION">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_STATIC_FIELD" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="DEFAULT_STATIC_METHOD" baseAttributes="DEFAULT_FUNCTION_DECLARATION">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_PARAMETER" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_LOCAL_VARIABLE" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_GLOBAL_VARIABLE" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_OPERATION_SIGN" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_BRACES" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_BRACKETS" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_PARENTHESES" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_SEMICOLON" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_DOT" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_COMMA" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="DEFAULT_LABEL" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="DEFAULT_PREDEFINED_SYMBOL" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+    <option name="DEFAULT_METADATA" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="DEFAULT_TAG" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="54657d" />
+      </value>
+    </option>
+    <option name="DEFAULT_ATTRIBUTE" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="54657d" />
+      </value>
+    </option>
+    <option name="DEFAULT_ENTITY" baseAttributes="DEFAULT_CONSTANT">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+    <option name="DEFAULT_VALID_STRING_ESCAPE" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="DEFAULT_INVALID_STRING_ESCAPE" baseAttributes="TEXT">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+        <option name="EFFECT_COLOR" value="B86A6A" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_TEMPLATE_LANGUAGE_COLOR" baseAttributes="TEXT">
+      <value>
+        <option name="BACKGROUND" value="0f1114" />
+      </value>
+    </option>
+
+    <!-- Highlighting -->
+    <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES" baseAttributes="TEXT">
+      <value>
+        <option name="BACKGROUND" value="181a1e" />
+        <option name="ERROR_STRIPE_COLOR" value="181a1e" />
+      </value>
+    </option>
+    <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES" baseAttributes="TEXT">
+      <value>
+        <option name="BACKGROUND" value="181a1e" />
+        <option name="ERROR_STRIPE_COLOR" value="181a1e" />
+      </value>
+    </option>
+    <option name="TEXT_SEARCH_RESULT_ATTRIBUTES" baseAttributes="TEXT">
+      <value>
+        <option name="BACKGROUND" value="332b1a" />
+        <option name="ERROR_STRIPE_COLOR" value="f2d49e" />
+      </value>
+    </option>
+    <option name="SEARCH_RESULT_ATTRIBUTES" baseAttributes="TEXT">
+      <value>
+        <option name="BACKGROUND" value="332b1a" />
+        <option name="ERROR_STRIPE_COLOR" value="f2d49e" />
+      </value>
+    </option>
+
+    <!-- Error / Warning / Info -->
+    <option name="ERRORS_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="EFFECT_COLOR" value="B86A6A" />
+        <option name="ERROR_STRIPE_COLOR" value="B86A6A" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="WARNING_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="EFFECT_COLOR" value="f2d49e" />
+        <option name="ERROR_STRIPE_COLOR" value="f2d49e" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="INFO_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="EFFECT_COLOR" value="64778d" />
+        <option name="ERROR_STRIPE_COLOR" value="64778d" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="WRONG_REFERENCES_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+      </value>
+    </option>
+    <option name="DEPRECATED_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="EFFECT_COLOR" value="f2d49e" />
+        <option name="EFFECT_TYPE" value="3" />
+      </value>
+    </option>
+    <option name="UNUSED_SYMBOL_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+        <option name="EFFECT_COLOR" value="8a949e" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+
+    <!-- Matched brace -->
+    <option name="MATCHED_BRACE_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="1e2025" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="UNMATCHED_BRACE_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+
+    <!-- Hyperlinks -->
+    <option name="HYPERLINK_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="64778d" />
+        <option name="EFFECT_COLOR" value="64778d" />
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="FOLLOWED_HYPERLINK_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+        <option name="EFFECT_COLOR" value="7a8db0" />
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
+
+    <!-- Todo / Bookmark -->
+    <option name="TODO_DEFAULT_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="f2d49e" />
+        <option name="FONT_TYPE" value="3" />
+        <option name="ERROR_STRIPE_COLOR" value="f2d49e" />
+      </value>
+    </option>
+
+    <!-- Folded text -->
+    <option name="FOLDED_TEXT_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+        <option name="BACKGROUND" value="121417" />
+        <option name="EFFECT_COLOR" value="2d3035" />
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
+
+    <!-- Breadcrumbs -->
+    <option name="BREADCRUMBS_CURRENT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+        <option name="BACKGROUND" value="181a1e" />
+      </value>
+    </option>
+    <option name="BREADCRUMBS_HOVERED" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+        <option name="BACKGROUND" value="121417" />
+      </value>
+    </option>
+    <option name="BREADCRUMBS_DEFAULT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="BREADCRUMBS_INACTIVE" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+
+    <!-- Python-specific -->
+    <option name="PY.DECORATOR" baseAttributes="DEFAULT_METADATA">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="PY.KEYWORD_ARGUMENT" baseAttributes="DEFAULT_PARAMETER">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="PY.SELF_PARAMETER" baseAttributes="DEFAULT_PARAMETER">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="PY.BUILTIN_NAME" baseAttributes="DEFAULT_PREDEFINED_SYMBOL">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="PY.PREDEFINED_DEFINITION" baseAttributes="DEFAULT_FUNCTION_DECLARATION">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="PY.PREDEFINED_USAGE" baseAttributes="DEFAULT_FUNCTION_CALL">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="PY.ANNOTATION" baseAttributes="DEFAULT_METADATA">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="PY.STRING" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="PY.FSTRING" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="PY.DOC_COMMENT" baseAttributes="DEFAULT_DOC_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="PY.FUNC_DEFINITION" baseAttributes="DEFAULT_FUNCTION_DECLARATION">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+
+    <!-- HTML / XML -->
+    <option name="HTML_TAG" baseAttributes="DEFAULT_TAG">
+      <value>
+        <option name="FOREGROUND" value="54657d" />
+      </value>
+    </option>
+    <option name="HTML_TAG_NAME" baseAttributes="DEFAULT_TAG">
+      <value>
+        <option name="FOREGROUND" value="54657d" />
+      </value>
+    </option>
+    <option name="HTML_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE">
+      <value>
+        <option name="FOREGROUND" value="54657d" />
+      </value>
+    </option>
+    <option name="HTML_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="HTML_ENTITY_REFERENCE" baseAttributes="DEFAULT_ENTITY">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+    <option name="HTML_CUSTOM_TAG_NAME" baseAttributes="HTML_TAG_NAME">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="XML_TAG" baseAttributes="DEFAULT_TAG">
+      <value>
+        <option name="FOREGROUND" value="54657d" />
+      </value>
+    </option>
+    <option name="XML_TAG_NAME" baseAttributes="DEFAULT_TAG">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="XML_ATTRIBUTE_NAME" baseAttributes="DEFAULT_ATTRIBUTE">
+      <value>
+        <option name="FOREGROUND" value="54657d" />
+      </value>
+    </option>
+    <option name="XML_ATTRIBUTE_VALUE" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="XML_PROLOGUE" baseAttributes="DEFAULT_TAG">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+
+    <!-- JSON -->
+    <option name="JSON.PROPERTY_KEY" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="JSON.STRING" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="JSON.NUMBER" baseAttributes="DEFAULT_NUMBER">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+    <option name="JSON.KEYWORD" baseAttributes="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+
+    <!-- YAML -->
+    <option name="YAML_SCALAR_KEY" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="YAML_SCALAR_VALUE" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="YAML_SCALAR_LIST" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="YAML_COMMENT" baseAttributes="DEFAULT_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="YAML_ANCHOR" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="YAML_ALIAS" baseAttributes="DEFAULT_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="YAML_TAG" baseAttributes="DEFAULT_TAG">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+
+    <!-- Markdown -->
+    <option name="MARKDOWN_HEADER" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="MARKDOWN_BOLD" baseAttributes="">
+      <value>
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="MARKDOWN_ITALIC" baseAttributes="">
+      <value>
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_SPAN" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+        <option name="BACKGROUND" value="0f1114" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_BLOCK" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+        <option name="BACKGROUND" value="0f1114" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_FENCE" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+        <option name="BACKGROUND" value="0f1114" />
+      </value>
+    </option>
+    <option name="MARKDOWN_LINK_TEXT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="64778d" />
+        <option name="EFFECT_COLOR" value="64778d" />
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="MARKDOWN_LINK_DESTINATION" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="MARKDOWN_LIST_MARKER" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+      </value>
+    </option>
+    <option name="MARKDOWN_BLOCK_QUOTE" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="MARKDOWN_HORIZONTAL_RULE" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="2d3035" />
+      </value>
+    </option>
+
+    <!-- Console colors (terminal ANSI) -->
+    <option name="CONSOLE_NORMAL_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="CONSOLE_ERROR_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+      </value>
+    </option>
+    <option name="CONSOLE_SYSTEM_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="CONSOLE_USER_INPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="526d7c" />
+      </value>
+    </option>
+
+    <!-- ANSI colors -->
+    <option name="CONSOLE_BLACK_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="090b0d" />
+      </value>
+    </option>
+    <option name="CONSOLE_RED_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+      </value>
+    </option>
+    <option name="CONSOLE_GREEN_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="526d7c" />
+      </value>
+    </option>
+    <option name="CONSOLE_YELLOW_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="f2d49e" />
+      </value>
+    </option>
+    <option name="CONSOLE_BLUE_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="64778d" />
+      </value>
+    </option>
+    <option name="CONSOLE_MAGENTA_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="CONSOLE_CYAN_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="CONSOLE_WHITE_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+    <option name="CONSOLE_DARKGRAY_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="CONSOLE_RED_BRIGHT_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+      </value>
+    </option>
+    <option name="CONSOLE_GREEN_BRIGHT_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="526d7c" />
+      </value>
+    </option>
+    <option name="CONSOLE_YELLOW_BRIGHT_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="f2d49e" />
+      </value>
+    </option>
+    <option name="CONSOLE_BLUE_BRIGHT_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="64778d" />
+      </value>
+    </option>
+    <option name="CONSOLE_MAGENTA_BRIGHT_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="CONSOLE_CYAN_BRIGHT_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="CONSOLE_WHITE_BRIGHT_OUTPUT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+      </value>
+    </option>
+
+    <!-- Diff -->
+    <option name="DIFF_INSERTED" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="1a252b" />
+      </value>
+    </option>
+    <option name="DIFF_DELETED" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="2b1a1a" />
+      </value>
+    </option>
+    <option name="DIFF_MODIFIED" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="2b2518" />
+      </value>
+    </option>
+    <option name="DIFF_CONFLICT" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="2b1a2b" />
+      </value>
+    </option>
+
+    <!-- Inline parameter hints -->
+    <option name="INLINE_PARAMETER_HINT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+        <option name="BACKGROUND" value="1e2025" />
+      </value>
+    </option>
+    <option name="INLINE_PARAMETER_HINT_CURRENT" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+        <option name="BACKGROUND" value="2d3035" />
+      </value>
+    </option>
+    <option name="INLINE_PARAMETER_HINT_HIGHLIGHTED" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="adbac7" />
+        <option name="BACKGROUND" value="181a1e" />
+      </value>
+    </option>
+
+    <!-- Debugger -->
+    <option name="EXECUTIONPOINT_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="1a252b" />
+      </value>
+    </option>
+    <option name="BREAKPOINT_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="2b1a1a" />
+      </value>
+    </option>
+    <option name="NOT_TOP_FRAME_ATTRIBUTES" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="121417" />
+      </value>
+    </option>
+
+    <!-- Injected language -->
+    <option name="INJECTED_LANGUAGE_FRAGMENT" baseAttributes="">
+      <value>
+        <option name="BACKGROUND" value="0f1114" />
+      </value>
+    </option>
+
+    <!-- Custom keyword sets -->
+    <option name="CUSTOM_KEYWORD1_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="CUSTOM_KEYWORD2_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="CUSTOM_KEYWORD3_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="CUSTOM_KEYWORD4_ATTRIBUTES" baseAttributes="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="f2d49e" />
+      </value>
+    </option>
+    <option name="CUSTOM_STRING_ATTRIBUTES" baseAttributes="DEFAULT_STRING">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+    <option name="CUSTOM_NUMBER_ATTRIBUTES" baseAttributes="DEFAULT_NUMBER">
+      <value>
+        <option name="FOREGROUND" value="6f6f87" />
+      </value>
+    </option>
+    <option name="CUSTOM_VALID_STRING_ESCAPE_ATTRIBUTES" baseAttributes="DEFAULT_VALID_STRING_ESCAPE">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="CUSTOM_INVALID_STRING_ESCAPE_ATTRIBUTES" baseAttributes="DEFAULT_INVALID_STRING_ESCAPE">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+      </value>
+    </option>
+    <option name="CUSTOM_LINE_COMMENT_ATTRIBUTES" baseAttributes="DEFAULT_LINE_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+    <option name="CUSTOM_MULTI_LINE_COMMENT_ATTRIBUTES" baseAttributes="DEFAULT_BLOCK_COMMENT">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+
+    <!-- Regex -->
+    <option name="REGEXP.CHAR_CLASS" baseAttributes="DEFAULT_ENTITY">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="REGEXP.META" baseAttributes="DEFAULT_KEYWORD">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+      </value>
+    </option>
+    <option name="REGEXP.QUOTE_CHAR" baseAttributes="DEFAULT_VALID_STRING_ESCAPE">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="REGEXP.REDUNDANT_ESCAPE" baseAttributes="DEFAULT_VALID_STRING_ESCAPE">
+      <value>
+        <option name="FOREGROUND" value="8a949e" />
+      </value>
+    </option>
+
+    <!-- Bad character -->
+    <option name="BAD_CHARACTER" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="B86A6A" />
+        <option name="EFFECT_COLOR" value="B86A6A" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+
+    <!-- Typo -->
+    <option name="TYPO" baseAttributes="">
+      <value>
+        <option name="EFFECT_COLOR" value="526d7c" />
+        <option name="EFFECT_TYPE" value="2" />
+      </value>
+    </option>
+
+    <!-- Rainbow brackets -->
+    <option name="RAINBOW_COLOR0" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="8f8fb3" />
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR1" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7a8db0" />
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR2" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="7fa8c9" />
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR3" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="f2d49e" />
+      </value>
+    </option>
+    <option name="RAINBOW_COLOR4" baseAttributes="">
+      <value>
+        <option name="FOREGROUND" value="647f9e" />
+      </value>
+    </option>
+  </attributes>
+</scheme>
