@@ -1,0 +1,55 @@
+<idea-plugin>
+    <id>com.x017.furusato.theme</id>
+    <name>Furusato Theme</name>
+    <version>1.0.0</version>
+    <vendor email="x017@users.noreply.github.com" url="https://github.com/x017/furusato-vscode">x017</vendor>
+
+    <description><![CDATA[
+        <p><strong>Furusato</strong> (ふるさと) — <em>a cozy place you return to.</em></p>
+        <p>A dark, modern theme for JetBrains IDEs with soft blues, greys, and subtle contrasts.</p>
+        <p>Ported from the <a href="https://github.com/x017/furusato-vscode">Furusato VS Code theme</a>.</p>
+        <br/>
+        <p><strong>Features:</strong></p>
+        <ul>
+            <li>Full IDE UI theming (toolbars, panels, dialogs, menus, popups, notifications)</li>
+            <li>Editor color scheme with syntax highlighting for Python, JS/TS, HTML, CSS, JSON, YAML, XML, Markdown, and more</li>
+            <li>Console/terminal ANSI colors</li>
+            <li>Diff viewer colors</li>
+            <li>Debugger highlights</li>
+            <li>Rainbow brackets</li>
+            <li>Git/VCS log colors</li>
+        </ul>
+        <br/>
+        <p><strong>Palette:</strong></p>
+        <ul>
+            <li>Background: <code>#090b0d</code></li>
+            <li>Foreground: <code>#adbac7</code></li>
+            <li>Keywords/Functions: <code>#8f8fb3</code> (italic)</li>
+            <li>Strings: <code>#647f9e</code></li>
+            <li>Types: <code>#7a8db0</code></li>
+            <li>Constants: <code>#6f6f87</code></li>
+            <li>Tags: <code>#54657d</code></li>
+            <li>Properties: <code>#7fa8c9</code></li>
+            <li>Errors: <code>#B86A6A</code></li>
+            <li>Warnings: <code>#f2d49e</code></li>
+        </ul>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <p><strong>1.0.0</strong></p>
+        <ul>
+            <li>Initial release</li>
+            <li>Full UI theme and editor color scheme</li>
+            <li>Ported from Furusato VS Code theme</li>
+        </ul>
+    ]]></change-notes>
+
+    <idea-version since-build="222" until-build=""/>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="com.x017.furusato.theme" path="/themes/Furusato.theme.json"/>
+        <bundledColorScheme path="/themes/Furusato"/>
+    </extensions>
+</idea-plugin>
